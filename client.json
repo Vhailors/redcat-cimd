@@ -1,0 +1,1 @@
+{"client_id": "https://raw.githubusercontent.com/Vhailors/rc-cimd-main/main/client.json", "client_name": "RC Integration Client", "token_endpoint_auth_method": "private_key_jwt", "grant_types": ["client_credentials"], "response_types": [], "jwks_uri": "https://raw.githubusercontent.com/Vhailors/rc-cimd-main/main/jwks.json"}

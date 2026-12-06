@@ -1,0 +1,10 @@
+{
+ "client_id": "https://tribunal-verbal-correctly-facility.trycloudflare.com/pb-meta.json",
+ "client_name": "rc-a3a8cc6c1b-pb-meta.json",
+ "grant_types": [
+  "client_credentials"
+ ],
+ "response_types": [],
+ "token_endpoint_auth_method": "none",
+ "scope": "mcp express pay wallet cards admin"
+}

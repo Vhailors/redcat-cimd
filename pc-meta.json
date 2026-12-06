@@ -1,0 +1,11 @@
+{
+ "client_id": "https://tribunal-verbal-correctly-facility.trycloudflare.com/pc-meta.json",
+ "client_name": "rc-a3a8cc6c1b-pc-meta.json",
+ "grant_types": [
+  "client_credentials",
+  "urn:ietf:params:oauth:grant-type:token-exchange"
+ ],
+ "response_types": [],
+ "token_endpoint_auth_method": "none",
+ "scope": "mcp"
+}

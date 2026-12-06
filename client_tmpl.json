@@ -1,0 +1,11 @@
+{
+ "client_id": "PLACEHOLDER",
+ "client_name": "rc-a7cbf6cc77 Validation Client",
+ "token_endpoint_auth_method": "private_key_jwt",
+ "token_endpoint_auth_signing_alg": "ES256",
+ "grant_types": [
+  "client_credentials"
+ ],
+ "response_types": [],
+ "jwks_uri": "PLACEHOLDER_JWKS"
+}

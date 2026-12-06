@@ -1,0 +1,1 @@
+{"client_id":"http://159.195.60.224:8000/oauth-client.json","client_name":"rc-a7512e923e","token_endpoint_auth_method":"none","grant_types":["client_credentials"],"response_types":[],"scope":"mcp:read mcp:write offline_access"}
