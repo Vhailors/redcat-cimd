@@ -1,5 +1,5 @@
 {
-  "client_id": "https://raw.githubusercontent.com/Vhailors/tangem-mcp-cimd/main/oauth-client.json",
+  "client_id": "https://vhailors.github.io/redcat-cimd/oauth-client.json",
   "token_endpoint_auth_method": "private_key_jwt",
   "token_endpoint_auth_signing_alg": "ES256",
   "jwks": {
