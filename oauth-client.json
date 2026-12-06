@@ -7,8 +7,8 @@
       {
         "kty": "EC",
         "crv": "P-256",
-        "x": "",
-        "y": "",
+        "x": "_hG_EQFEqN7zqhF2NFMAds5epODLFiB24LFdVsK74Zk",
+        "y": "4UWW6AlJYrZET0-Cjvbzp_5X6o11zc1uboe9R2gVvQw",
         "use": "sig",
         "alg": "ES256",
         "kid": "rc-cimd-1"
