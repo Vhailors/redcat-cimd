@@ -1,1 +1,11 @@
-{"client_id":"http://159.195.60.224:8000/oauth-client.json","client_name":"rc-a7512e923e","token_endpoint_auth_method":"none","grant_types":["client_credentials"],"response_types":[],"scope":"mcp:read mcp:write offline_access"}
+{
+  "client_id": "https://Vhailors.github.io/redcat-cimd-62664b/oauth-client.json",
+  "token_endpoint_auth_method": "private_key_jwt",
+  "token_endpoint_auth_signing_alg": "ES256",
+  "jwks_uri": "https://Vhailors.github.io/redcat-cimd-62664b/jwks.json",
+  "grant_types": [
+    "client_credentials"
+  ],
+  "response_types": [],
+  "client_name": "redcat cimd probe"
+}
