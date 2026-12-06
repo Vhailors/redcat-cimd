@@ -1,8 +1,20 @@
 {
-  "client_id": "https://Vhailors.github.io/redcat-cimd-62664b/oauth-client.json",
+  "client_id": "https://raw.githubusercontent.com/Vhailors/tangem-mcp-cimd/main/oauth-client.json",
   "token_endpoint_auth_method": "private_key_jwt",
   "token_endpoint_auth_signing_alg": "ES256",
-  "jwks_uri": "https://Vhailors.github.io/redcat-cimd-62664b/jwks.json",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "EC",
+        "crv": "P-256",
+        "x": "",
+        "y": "",
+        "use": "sig",
+        "alg": "ES256",
+        "kid": "rc-cimd-1"
+      }
+    ]
+  },
   "grant_types": [
     "client_credentials"
   ],
