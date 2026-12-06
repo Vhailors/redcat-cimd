@@ -1,9 +1,8 @@
 {
   "client_id": "https://vhailors.github.io/redcat-cimd/oauth-client.json",
   "client_name": "jev l3 probe client",
-  "token_endpoint_auth_method": "private_key_jwt",
-  "token_endpoint_auth_signing_alg": "ES256",
-  "jwks_uri": "https://vhailors.github.io/redcat-cimd/jwks.json",
+  "token_endpoint_auth_method": "none",
+  "scope": "mcp",
   "grant_types": [
     "client_credentials"
   ],
